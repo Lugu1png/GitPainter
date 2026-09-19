@@ -1,0 +1,5 @@
+.venv/
+.env
+drawing.json
+__pycache__/
+*.pyc
